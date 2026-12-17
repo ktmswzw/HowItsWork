@@ -1,0 +1,101 @@
+:root {
+  --font-sans: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, monospace;
+
+  /* Vintage Engineering Manual Light Theme (matched to prototype parchment #F7F1E3) */
+  --bg-page: #f7f1e3;
+  --bg-sidebar: #ede5d4;
+  --bg-surface: #fcf9f2;
+  --bg-subtle: #eee7d7;
+  --bg-elevated: #fffdf8;
+  --bg-stage: #f7f1e3;
+  --border: #d8ccb6;
+  --border-strong: #b8aa90;
+  --ink: #1c1a17;
+  --text-primary: #1c1a17;
+  --text-secondary: #524b40;
+  --text-muted: #7b7263;
+
+  /* Unified electrical semantic palette */
+  --wire-live: #c9681e;
+  --wire-live-soft: #f9eee0;
+  --wire-neutral: #2b6cb0;
+  --wire-neutral-soft: #eaf1fb;
+  --wire-earth: #1f7a68;
+  --wire-earth-soft: #e6f4f0;
+  --wire-control: #de8926;
+  --wire-idle: #8f897e;
+  --wire-fault: #c93535;
+
+  /* Prototype teal engineering accent */
+  --accent: #1f7a72;
+  --accent-hover: #17615a;
+  --accent-soft: #e5f3f1;
+  --accent-text: #ffffff;
+  --ok-bg: #e7f4ee;
+  --ok-border: #96cbb8;
+  --ok-text: #155c4a;
+  --warn-bg: #fcf2df;
+  --warn-border: #e2b870;
+  --warn-text: #8c4a0d;
+  --danger-bg: #fcedec;
+  --danger-border: #e5a3a3;
+  --danger-text: #9b2222;
+  --idle-bg: #efe8d8;
+  --idle-border: #d8ccb6;
+  --idle-text: #564f43;
+
+  --shadow-sm: 0 1px 2px rgba(28, 26, 23, 0.08);
+  --shadow-md: 0 4px 14px rgba(28, 26, 23, 0.1);
+  --shadow-lg: 0 14px 36px rgba(28, 26, 23, 0.16);
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-pill: 999px;
+}
+
+html[data-theme='dark'] {
+  --bg-page: #13161e;
+  --bg-sidebar: #181c26;
+  --bg-surface: #1b202b;
+  --bg-subtle: #232a38;
+  --bg-elevated: #262e3e;
+  --bg-stage: #161922;
+  --border: #2c3547;
+  --border-strong: #3e4b64;
+  --ink: #f3efe4;
+  --text-primary: #f3efe4;
+  --text-secondary: #b9c1cf;
+  --text-muted: #8490a3;
+
+  --wire-live: #df7b34;
+  --wire-live-soft: rgba(223, 123, 52, 0.16);
+  --wire-neutral: #588ee6;
+  --wire-neutral-soft: rgba(88, 142, 230, 0.16);
+  --wire-earth: #2da686;
+  --wire-earth-soft: rgba(45, 166, 134, 0.16);
+  --wire-control: #eba03a;
+  --wire-idle: #6b7688;
+  --wire-fault: #e55252;
+
+  --accent: #2ea69b;
+  --accent-hover: #3abcb0;
+  --accent-soft: rgba(46, 166, 155, 0.16);
+  --accent-text: #ffffff;
+  --ok-bg: rgba(31, 122, 104, 0.22);
+  --ok-border: rgba(65, 196, 165, 0.42);
+  --ok-text: #86e6cd;
+  --warn-bg: rgba(223, 146, 43, 0.18);
+  --warn-border: rgba(240, 179, 86, 0.42);
+  --warn-text: #fbd696;
+  --danger-bg: rgba(201, 53, 53, 0.2);
+  --danger-border: rgba(235, 110, 110, 0.45);
+  --danger-text: #f8a4a4;
+  --idle-bg: #1f2533;
+  --idle-border: #303a4f;
+  --idle-text: #c2cbd9;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 18px 46px rgba(0, 0, 0, 0.55);
+}
